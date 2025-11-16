@@ -1,5 +1,5 @@
 ---
-title: "Frustrations of an \"AI era\" AI engineer (Part 1)"
+title: "(Part 1) Frustrations of an \"AI era\" AI engineer"
 description: "MLEs vs. software engineers: the fight over AI leadership"
 date: 2025-08-29
 draft: false
